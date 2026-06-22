@@ -4,7 +4,7 @@ Bienvenido a mi primer proyecto en GitHub.
 
 ## Descripcion
 
-Este proyecto es un calculador simple en Python que permite realizar operasiones matematicas basicas.
+Este proyecto es un calculador simple en Python que permite realizar operaciones matematicas basicas.
 
 ## Funcionalidades
 
